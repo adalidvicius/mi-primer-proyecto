@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-primary bg-opacity-25 ">
+
+    <div class="container-fluid mt-0 bg-primary bg-gradient p-3 text-white">
+        <div class="row align-items-center"> 
+            <div class="col-3 text-center p-2">
+                <img src="iconohtml.png" class="img-fluid rounded-circle mx-auto d-block" alt="html" >
+            </div>
+            <div class="col-6 text-white text-center py-3">
+                <h1 class="h3 m-0">MANUAL BOOTSTRAP</h1>
+            </div>
+            <div class="col-3  text-center p-2">
+                <img src="boostrappp2.png" class="img-fluid rounded mx-auto d-block p-3 " alt="bootstrap">
+            </div>
+        </div>  
+    </div>
+
+    <div class="container mt-3">
+        <p class="h5 text-center font-monospace fst-italic">Manual iteractivo de BOOTSTRAP</p>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-1">   <!-- aqui Configuramos la rejilla responsiva -->
+        <!-- Etiqueta 1 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Botones BS5</h5>
+                <p>Bootstrap ofrece diferentes estilos de botones:<br>
+                    Las clases de botones se pueden usar en los elementos &lt;a &gt;, &lt;button &gt;, o &lt;input &gt;: <br>
+                    y colocarse duferentes tipos de colores como esta en el ejemplo.
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo1">Click Aqui</button>
+                <div id="demo1" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo1" >Ej. Boton</button>
+&lt;button type="button" class="btn"&gt;Basic&lt;/button&gt;
+&lt;button type="button" class="btn btn-primary"&gt;Primary&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary"&gt;Secondary&lt;/button&gt;
+&lt;button type="button" class="btn btn-success"&gt;Success&lt;/button&gt;
+&lt;button type="button" class="btn btn-info"&gt;Info&lt;/button&gt;
+&lt;button type="button" class="btn btn-warning"&gt;Warning&lt;/button&gt;
+&lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
+&lt;button type="button" class="btn btn-dark"&gt;Dark&lt;/button&gt;
+&lt;button type="button" class="btn btn-light"&gt;Light&lt;/button&gt;
+&lt;button type="button" class="btn btn-link"&gt;Link&lt;/button&gt;
+
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="boton.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+        <!-- Etiqueta 2 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Responsive - containers</h5>
+                <p>Bootstrap ofrece diferentes estilos de botones:<br>
+                    También puedes usar las .container-sm|md|lg|xlclases para determinar cuándo el contenedor debe ser adaptable.
+                    El tamaño max-widthdel contenedor cambiará en diferentes tamaños de pantalla/ventanas gráficas:
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo2">Click Aqui</button>
+                    <div id="demo2" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo2" >Ej. Resposive Container</button>
+&lt;div class="container-sm"&gt;.container-sm&lt;/div&gt;
+&lt;div class="container-md"&gt;.container-md&lt;/div&gt;
+&lt;div class="container-lg"&gt;.container-lg&lt;/div&gt;
+&lt;div class="container-xl"&gt;.container-xl&lt;/div&gt;
+&lt;div class="container-xxl"&gt;.container-xxl&lt;/div&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="dos.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 3 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Badges</h5>
+                <p>Utilice la .badgeclase junto con una clase contextual (como .bg-secondary)
+                    dentro de <span> los elementos para crear insignias rectangulares.
+                    Tenga en cuenta que las insignias se escalan para coincidir con el tamaño del elemento padre (si lo hay):
+                    Bootstrap ofrece diferentes estilos de botones:</p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo3">Click Aqui</button>
+                <div id="demo3" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo3" >Ej. Badges</button>
+&lt;h1&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h1&gt;
+&lt;h2&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h2&gt;
+&lt;h3&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h3&gt;
+&lt;h4&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h4&gt;
+&lt;h5&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h5&gt;
+&lt;h6&gt;Example heading &lt;span class="badge bg-secondary"&gt;New&lt;/span&gt;&lt;/h6&gt;
+
+                            <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="tres.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+        <!-- Etiqueta 4 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Progress Bars</h5>
+                <p>Se puede utilizar una barra de progreso para mostrar en qué punto del proceso se encuentra el usuario.
+                La altura de la barra de progreso es 1rem(normalmente 16px) por defecto. Utilice la height propiedad CSS para cambiarla
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo4">Click Aqui</button>
+                <div id="demo4" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo4" >Ej. Progress Bars</button>
+&lt;div class="progress" style="height:20px"&gt;
+&lt;div class="progress-bar" style="width:40%;"&gt;&lt;/div&gt;
+&lt;/div&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="cuatro.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 5 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Etiqueta Targetas</h5>
+                <p>Bootstrap ofrece diferentes estilos de botones:<br>
+                    Las clases de botones se pueden usar en los elementos &lt;a &gt;, &lt;button &gt;, o &lt;input &gt;: <br>
+                    y colocarse duferentes tipos de colores como esta en el ejemplo.               
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo5">Click Aqui</button>
+                    <div id="demo5" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo5" >Ej. Tarjeta</button>
+&lt;div class="card" style="width:500px"&gt;
+  &lt;img class="card-img-top" src="img_avatar1.png" alt="Card image"&gt;
+  &lt;div class="card-img-overlay"&gt;
+    &lt;h4 class="card-title"&gt;John Doe&lt;/h4&gt;
+    &lt;p class="card-text"&gt;Some example text.&lt;/p&gt;
+    &lt;a href="#" class="btn btn-primary"&gt;See Profile&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+
+                                <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="cinco.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 6 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Modal BS5</h5>
+                <p>
+                    El componente Modal es un cuadro de diálogo/ventana emergente que se muestra encima de la página actual <br>
+                    Utilice esta .fadeclase para agregar un efecto de desvanecimiento al abrir y cerrar la ventana modal:
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo6">Click Aqui</button>
+                <div id="demo6" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo6" >Ej. Modal</button>
+&lt;!-- Fading modal --&gt;
+&lt;lt;div class="modal fade"&gt;&lt;/div&gt;
+&lt;!-- Modal without animation --&gt;
+&lt;div class="modal"&gt;&lt;/div&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="seis.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+        <!-- Etiqueta 7 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Popovers</h5>
+                <p>
+                    El componente Popover es similar a las sugerencias emergentes; se trata de una ventana emergente que aparece cuando el usuario hace clic en un elemento. La diferencia radica en que el Popover puede contener mucho más contenido.
+                    Para crear un popover, agregue el data-bs-toggle="popover" atributo a un elemento.
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo7">Click Aqui</button>
+                <div id="demo7" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo7" >Ej. Popover</button>
+&lt;button type="button" class="btn btn-primary" data-bs-toggle="popover" title="Popover Header" data-bs-content="Some content inside the popover"&gt;
+  Toggle popover
+&lt;/button&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="siete.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 8 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Flexbox</h5>
+                <p>
+                    El módulo Flexible Box Layout facilita el diseño de estructuras de diseño flexibles y adaptables sin necesidad de usar float ni posicionamiento.
+                    Para crear un contenedor flexbox y transformar los hijos directos en elementos flex, utilice la d-flexclase:
+                   
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo8">Click Aqui</button>
+                    <div id="demo8" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo8" >Ej. Flexbox</button>
+&lt;div class="d-flex p-3 bg-secondary text-white"&gt;
+  &lt;div class="p-2 bg-info"&gt;Flex item 1&lt;/div&gt;
+  &lt;div class="p-2 bg-warning"&gt;Flex item 2&lt;/div&gt;
+  &lt;div class="p-2 bg-primary"&gt;Flex item 3&lt;/div&gt;
+&lt;/div&gt;
+                                <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="ocho.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 9 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Navegadores</h5>
+                <p>
+                   Si desea crear un menú horizontal simple, agregue la .navclase a un <ul>elemento, seguido de .nav-item para cada uno &lt;li&gt;y agregue la .nav-linkclase a sus enlaces:
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo9">Click Aqui</button>
+                <div id="demo9" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo9" >Ej. Navegador</button>
+
+&lt;ul class="nav"&gt;
+  &lt;li class="nav-item"&gt;
+    &lt;a class="nav-link" href="#"&gt;Link&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li class="nav-item"&gt;
+    &lt;a class="nav-link" href="#"&gt;Link&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li class="nav-item"&gt;
+    &lt;a class="nav-link" href="#"&gt;Link&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li class="nav-item"&gt;
+    &lt;a class="nav-link disabled" href="#"&gt;Disabled&lt;/a&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;                            
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="nueve.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 10 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Barras de progreso</h5>
+                <p>
+                    Se puede utilizar una barra de progreso para mostrar en qué punto del proceso se encuentra el usuario.
+                    Para crear una barra de progreso predeterminada, agregue una .progressclase a un elemento contenedor y agregue la .progress-barclase a su elemento hijo. Utilice la widthpropiedad CSS para establecer el ancho de la barra de progreso:
+                    
+                    
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo10">Click Aqui</button>
+                <div id="demo10" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo10" >Ej. Barras</button>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar" style="width:70%"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="diez.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 11 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Alertas</h5>
+                <p>
+                    Bootstrap 5 proporciona una manera sencilla de crear mensajes de alerta predefinidos:
+                    Las alertas se crean con la .alertclase, seguida de una de las clases contextuales .alert-success, .alert-info, .alert-warning, .alert-danger, .alert-primary, .alert-secondary, .alert-lighto .alert-dark:
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo11">Click Aqui</button>
+                    <div id="demo11" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo11" >Ej. alertas</button>
+&lt;div class="alert alert-success"&gt;
+  &lt;strong&gt;Success!&lt;/strong&gt; Indicates a successful or positive action.
+&lt;/div&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="once.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 12 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Colores de texto</h5>
+                <p>
+                    Bootstrap 5 tiene algunas clases contextuales que se pueden usar para proporcionar "significado a través de los colores".
+Las clases para los colores del texto son: .text-muted, .text-primary, .text-success, .text-info, .text-warning, .text-danger, .text-secondary, .text-white, .text-dark, .text-body(color de cuerpo predeterminado/a menudo negro) y .text-light:
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo12">Click Aqui</button>
+                <div id="demo12" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo12" >Ej. Colores de texto</button>
+
+&lt;p class="text-muted"&gt;This text is muted.&lt;/p&gt;
+&lt;p class="text-primary"&gt;This text is important.&lt;/p&gt;
+&lt;p class="text-success"&gt;This text indicates success.&lt;/p&gt;
+&lt;p class="text-info"&gt;This text represents some information.&lt;/p&gt;
+&lt;p class="text-warning"&gt;This text represents a warning.&lt;/p&gt;
+&lt;p class="text-danger"&gt;This text represents danger.&lt;/p&gt;
+&lt;p class="text-secondary"&gt;Secondary text.&lt;/p&gt;
+&lt;p class="text-dark"&gt;This text is dark grey.&lt;/p&gt;
+&lt;p class="text-body"&gt;Default body color (often black).&lt;/p&gt;
+&lt;p class="text-light"&gt;This text is light grey (on white background).&lt;/p&gt;
+&lt;p class="text-white"&gt;This text is white (on white background).&lt;/p&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="doce.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 13 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Colores de fondo</h5>
+                <p>Bootstrap ofrece diferentes estilos de botones:<br>
+                    Las clases de botones se pueden usar en los elementos &lt;a &gt;, &lt;button &gt;, o &lt;input &gt;: <br>
+                    y colocarse duferentes tipos de colores como esta en el ejemplo.
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo13">Click Aqui</button>
+                <div id="demo13" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo13" >Ej. colores de fondo</button>
+&lt;div class="bg-primary p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-success p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-info p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-warning p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-danger p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-secondary p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-dark p-3"&gt;&lt;/div&gt;
+&lt;div class="bg-light p-3"&gt;&lt;/div&gt;                            
+
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="trece.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 14 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Cuadriculas</h5>
+                <p>
+.col-(Dispositivos extra pequeños: ancho de pantalla inferior a 576 píxeles);
+.col-sm-(Dispositivos pequeños: ancho de pantalla igual o superior a 576 píxeles);
+.col-md-(Dispositivos medianos: ancho de pantalla igual o superior a 768 píxeles); 
+.col-lg-(Dispositivos grandes: ancho de pantalla igual o superior a 992 píxeles); 
+.col-xl-(Dispositivos extragrandes: ancho de pantalla igual o superior a 1200 píxeles); 
+.col-xxl-(Dispositivos extragrandes: ancho de pantalla igual o superior a 1400 píxeles)    
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo14">Click Aqui</button>
+                    <div id="demo14" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo14" >Ej. cuadricula</button>
+&lt;div class="row"&gt;
+  &lt;div class="col-*-*"&gt;&lt;/div&gt;
+  &lt;div class="col-*-*"&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="row"&gt;
+  &lt;div class="col-*-*"&gt;&lt;/div&gt;
+  &lt;div class="col-*-*"&gt;&lt;/div&gt;
+  &lt;div class="col-*-*"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Or let Bootstrap automatically handle the layout --&gt;
+&lt;div class="row"&gt;
+  &lt;div class="col"&gt;&lt;/div&gt;
+  &lt;div class="col"&gt;&lt;/div&gt;
+  &lt;div class="col"&gt;&lt;/div&gt;
+&lt;/div&gt;
+                                <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="catorce.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 15 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Modo oscuro</h5>
+                <p>
+                   Por defecto, las páginas de Bootstrap tienen un color de fondo blanco (claro).
+Si desea cambiar toda la página a un color más oscuro, puede agregar data-bs-theme="dark"
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo15">Click Aqui</button>
+                <div id="demo15" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo15" >Ej. modo oscuro</button>
+&lt;div class="dropdown" data-bs-theme="dark"&gt;
+                            <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="quince.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 16 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>casillas de verificación</h5>
+                <p>
+                   Las casillas de verificación se utilizan si se desea que el usuario seleccione varias opciones de una lista de opciones predefinidas.
+                   Para dar estilo a las casillas de verificación, utilice un elemento contenedor class="form-check"para garantizar los márgenes adecuados para las etiquetas y las casillas de verificación.
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo16">Click Aqui</button>
+                <div id="demo16" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo16" >Ej. casillas de verificación</button>
+&lt;div class="form-check"&gt;
+  &lt;input class="form-check-input" type="checkbox" id="check1" name="option1" value="something" checked&gt;
+  &lt;label class="form-check-label"&gt;Option 1&lt;/label&gt;
+&lt;/div&gt;
+
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="dieciseis.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 17 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Botones de radio</h5>
+                <p>Bootstrap ofrece diferentes estilos de botones:<br>
+                    Las clases de botones se pueden usar en los elementos &lt;a &gt;, &lt;button &gt;, o &lt;input &gt;: <br>
+                    y colocarse duferentes tipos de colores como esta en el ejemplo.               
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo17">Click Aqui</button>
+                    <div id="demo17" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo17" >Ej. Radio</button>
+&lt;div class="form-check"&gt;
+  &lt;input type="radio" class="form-check-input" id="radio1" name="optradio" value="option1" checked&gt;Option 1
+  &lt;label class="form-check-label" for="radio1"&gt;&lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="form-check"&gt;
+  &lt;input type="radio" class="form-check-input" id="radio2" name="optradio" value="option2"&gt;Option 2
+  &lt;label class="form-check-label" for="radio2"&gt;&lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="form-check"&gt;
+  &lt;input type="radio" class="form-check-input" disabled&gt;Option 3
+  &lt;label class="form-check-label"&gt;&lt;/label&gt;
+&lt;/div&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="diecisiete.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+        <!-- Etiqueta 18 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Gama personalizada</h5>
+                <p>
+                    Para dar estilo a un menú de rango, agregue la .form-rangeclase al elemento de entrada con type="range":
+
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo18">Click Aqui</button>
+                <div id="demo18" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo18" >Ej. Gama personalizada</button>
+&lt;label for="customRange" class="form-label"&gt;Custom range&lt;/label&gt;
+&lt;input type="range" class="form-range" id="customRange"&gt;
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                        </pre>
+                    </div>
+                </div>
+                <a href="dieciocho.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+  
+            </div>
+        </div>
+
+            <!-- Etiqueta 19 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Etiquetas flotantes</h5>
+                <p>
+                   Por defecto, al usar etiquetas, estas suelen aparecer encima del campo de entrada, Por defecto, al usar etiquetas, estas suelen aparecer encima del campo de entrada:
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo19">Click Aqui</button>
+                <div id="demo19" class="collapse">
+                    <div class="card card-body bg-dark">
+                        <pre class="m-0 text-info">
+                            <button data-bs-toggle="collapse" data-bs-target="#demo19" >Ej. Etiquetas flotantes</button>
+&lt;div class="form-floating mb-3 mt-3"&gt;
+  &lt;input type="text" class="form-control" id="email" placeholder="Enter email" name="email"&gt;
+  &lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="form-floating mt-3 mb-3"&gt;
+  &lt;input type="text" class="form-control" id="pwd" placeholder="Enter password" name="pswd"&gt;
+  &lt;label for="pwd"&gt;Password&lt;/label&gt;
+&lt;/div&gt;
+
+
+<!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->   
+                        </pre>
+                    </div>
+                </div>
+                <a href="diecinueve.html" target="_blank" class="btn btn-outline-primary">
+                    Ver en Browser (Preview)
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Etiqueta 20 -->
+        <div class="col">
+            <div class="p-3 border bg-light text-center">
+                <h5>Radio del borde</h5>
+                <p>
+                   Agregue esquinas redondeadas a un elemento con las roundedclases:
+                   
+                </p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#demo20">Click Aqui</button>
+                    <div id="demo20" class="collapse">
+                        <div class="card card-body bg-dark">
+                            <pre class="m-0 text-info">
+                                <button data-bs-toggle="collapse" data-bs-target="#demo20" >Ej. radio del borde</button>
+&lt;span class="rounded"&gt;&lt;/span&gt;
+&lt;span class="rounded-top"&gt;&lt;/span&gt;
+&lt;span class="rounded-end"&gt;&lt;/span&gt;
+&lt;span class="rounded-bottom"&gt;&lt;/span&gt;
+&lt;span class="rounded-start"&gt;&lt;/span&gt;
+&lt;span class="rounded-circle"&gt;&lt;/span&gt;
+&lt;span class="rounded-pill" style="width:130px"&gt;&lt;/span&gt;
+&lt;span class="rounded-0"&gt;&lt;/span&gt;
+&lt;span class="rounded-1"&gt;&lt;/span&gt;
+&lt;span class="rounded-2"&gt;&lt;/span&gt;
+&lt;span class="rounded-3"&gt;&lt;/span&gt;
+&lt;span class="rounded-4"&gt;&lt;/span&gt;
+&lt;span class="rounded-5"&gt;&lt;/span&gt;
+                                <!--&lt; significa Less Than (Menor que: <).&gt; significa Greater Than (Mayor que: >).&quot; se usa para las comillas (")-->                    
+                           </pre>
+                       </div>
+                   </div>
+                   <a href="veinte.html" target="_blank" class="btn btn-outline-primary">
+                       Ver en Browser (Preview)
+                   </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<footer class="bg-dark text-white py-4 mt-5 border-top border-secondary">
+  <div class="container">
+    <div class="row text-center">
+      
+      <div class="col-12 col-md-4 mb-3 mb-md-0">
+        <h5 class="text-uppercase">Autor: Adalid Pocoata Quispe</h5>
+        <p class="small mb-0">&copy; 2026 Derechos reservados.</p>
+      </div>
+
+
+
+
+
+
+       <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <p class="small mb-0">Mas informacion: 73512xxx</p>
+        </div>
+
+
+      
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
